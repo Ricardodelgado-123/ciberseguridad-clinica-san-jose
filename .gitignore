@@ -3,6 +3,9 @@ terraform/*.tfstate
 terraform/*.tfstate.*
 terraform/.terraform.lock.hcl
 api/login_body.json
+lab_flask/*.db
+__pycache__/
+*.pyc
 docs/
 *.mp4
 *.pdf

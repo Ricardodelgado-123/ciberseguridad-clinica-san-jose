@@ -1,0 +1,17 @@
+2026-12-01 00:04:34,821 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-12-01 00:04:34,822 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-01 00:06:56,442 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-12-01 00:06:56,442 [INFO] [33mPress CTRL+C to quit[0m
+2026-12-01 00:06:59,336 [WARNING] SQLI_BLOQUEADO | Intento de inyeccion SQL en /login con usuario=dr_garcia' --
+2026-12-01 00:06:59,339 [WARNING] LOGIN_FALLIDO | Credenciales rechazadas para usuario=dr_garcia' --
+2026-12-01 00:06:59,340 [INFO] 127.0.0.1 - - [01/Dec/2026 00:06:59] "[31m[1mPOST /login HTTP/1.1[0m" 401 -
+2026-12-01 00:06:59,415 [WARNING] XSS_DETECTADO | Payload neutralizado en /buscar: <script>alert(1)</script>
+2026-12-01 00:06:59,417 [INFO] 127.0.0.1 - - [01/Dec/2026 00:06:59] "GET /buscar?q=<script>alert(1)</script> HTTP/1.1" 200 -
+2026-12-01 00:06:59,435 [INFO] LOGIN_EXITOSO | Usuario autenticado: dr_garcia (id=1)
+2026-12-01 00:06:59,436 [INFO] 127.0.0.1 - - [01/Dec/2026 00:06:59] "POST /login HTTP/1.1" 200 -
+2026-12-01 00:06:59,441 [INFO] CONSULTA_AUTORIZADA | Usuario dr_garcia consulto expediente 101
+2026-12-01 00:06:59,442 [INFO] 127.0.0.1 - - [01/Dec/2026 00:06:59] "GET /api/expediente/101 HTTP/1.1" 200 -
+2026-12-01 00:06:59,446 [ERROR] IDOR_BLOQUEADO | Usuario dr_garcia (id=1) intento acceder al expediente 102 (medico_id=2)
+2026-12-01 00:06:59,446 [INFO] 127.0.0.1 - - [01/Dec/2026 00:06:59] "[31m[1mGET /api/expediente/102 HTTP/1.1[0m" 403 -
