@@ -1,0 +1,475 @@
+[2026-11-30T00:36:31.170Z] [INFO] API Segura de la Clinica iniciada en http://localhost:3000
+[2026-11-30T01:49:18.067Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T01:49:54.724Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T01:50:39.444Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T01:51:13.234Z] [ALERTA] Intento de acceso no autorizado (IDOR) al paciente ID=102 por dr_garcia
+[2026-11-30T01:51:13.349Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101' OR '1'='1" por usuario dr_garcia
+[2026-11-30T02:34:11.259Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T02:34:24.655Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T02:34:43.273Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T03:38:03.237Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:38:03.886Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:38:04.138Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T03:38:06.633Z] [ALERTA] Intento de acceso no autorizado (IDOR) al paciente ID=102 por dr_garcia
+[2026-11-30T03:38:36.840Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T03:38:42.444Z] [ALERTA] Intento de acceso sin JWT valido a /api/pacientes?id=101
+[2026-11-30T03:39:19.807Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://www.google.com/" por usuario dr_garcia
+[2026-11-30T03:39:19.823Z] [WARN] Login fallido para usuario: http://www.google.com/
+[2026-11-30T03:39:19.841Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://www.google.com:80/" por usuario dr_garcia
+[2026-11-30T03:39:19.850Z] [WARN] Login fallido para usuario: http://www.google.com:80/
+[2026-11-30T03:39:19.857Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://www.google.com" por usuario dr_garcia
+[2026-11-30T03:39:19.866Z] [WARN] Login fallido para usuario: http://www.google.com
+[2026-11-30T03:39:19.871Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://www.google.com/search?q=ZAP" por usuario dr_garcia
+[2026-11-30T03:39:19.882Z] [WARN] Login fallido para usuario: http://www.google.com/search?q=ZAP
+[2026-11-30T03:39:19.889Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://www.google.com:80/search?q=ZAP" por usuario dr_garcia
+[2026-11-30T03:39:19.903Z] [WARN] Login fallido para usuario: http://www.google.com:80/search?q=ZAP
+[2026-11-30T03:39:19.908Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="www.google.com/" por usuario dr_garcia
+[2026-11-30T03:39:19.917Z] [WARN] Login fallido para usuario: www.google.com/
+[2026-11-30T03:39:19.923Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="www.google.com:80/" por usuario dr_garcia
+[2026-11-30T03:39:19.927Z] [WARN] Login fallido para usuario: www.google.com:80/
+[2026-11-30T03:39:19.936Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="www.google.com" por usuario dr_garcia
+[2026-11-30T03:39:19.942Z] [WARN] Login fallido para usuario: www.google.com
+[2026-11-30T03:39:19.953Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="www.google.com/search?q=ZAP" por usuario dr_garcia
+[2026-11-30T03:39:19.962Z] [WARN] Login fallido para usuario: www.google.com/search?q=ZAP
+[2026-11-30T03:39:19.972Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="www.google.com:80/search?q=ZAP" por usuario dr_garcia
+[2026-11-30T03:39:19.977Z] [WARN] Login fallido para usuario: www.google.com:80/search?q=ZAP
+[2026-11-30T03:39:19.990Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.000Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.008Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.018Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.026Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.036Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.047Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.056Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.067Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.076Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.100Z] [WARN] Login fallido para usuario: 335593090719791507.owasp.org
+[2026-11-30T03:39:20.114Z] [WARN] Login fallido para usuario: https://335593090719791507.owasp.org
+[2026-11-30T03:39:20.119Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="335593090719791507.owasp.org" por usuario dr_garcia
+[2026-11-30T03:39:20.126Z] [WARN] Login fallido para usuario: https://335593090719791507%2eowasp%2eorg
+[2026-11-30T03:39:20.136Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="https://335593090719791507.owasp.org" por usuario dr_garcia
+[2026-11-30T03:39:20.140Z] [WARN] Login fallido para usuario: 5;URL='https://335593090719791507.owasp.org'
+[2026-11-30T03:39:20.151Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="https://335593090719791507%2eowasp%2eorg" por usuario dr_garcia
+[2026-11-30T03:39:20.156Z] [WARN] Login fallido para usuario: URL='http://335593090719791507.owasp.org'
+[2026-11-30T03:39:20.159Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="5;URL='https://335593090719791507.owasp.org'" por usuario dr_garcia
+[2026-11-30T03:39:20.169Z] [WARN] Login fallido para usuario: https://335593090719791507.owasp.org/?dr_garcia
+[2026-11-30T03:39:20.179Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="URL='http://335593090719791507.owasp.org'" por usuario dr_garcia
+[2026-11-30T03:39:20.183Z] [WARN] Login fallido para usuario: 5;URL='https://335593090719791507.owasp.org/?dr_garcia'
+[2026-11-30T03:39:20.189Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="https://335593090719791507.owasp.org/?101" por usuario dr_garcia
+[2026-11-30T03:39:20.199Z] [WARN] Login fallido para usuario: https://\335593090719791507.owasp.org
+[2026-11-30T03:39:20.206Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="5;URL='https://335593090719791507.owasp.org/?101'" por usuario dr_garcia
+[2026-11-30T03:39:20.214Z] [WARN] Login fallido para usuario: http://\335593090719791507.owasp.org
+[2026-11-30T03:39:20.221Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="https://\335593090719791507.owasp.org" por usuario dr_garcia
+[2026-11-30T03:39:20.227Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.236Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="http://\335593090719791507.owasp.org" por usuario dr_garcia
+[2026-11-30T03:39:20.241Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.252Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.262Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.272Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.281Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.296Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.306Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.315Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.337Z] [WARN] Login fallido para usuario: <!--#EXEC cmd="ls /"-->
+[2026-11-30T03:39:20.351Z] [WARN] Login fallido para usuario: "><!--#EXEC cmd="ls /"--><
+[2026-11-30T03:39:20.356Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<!--#EXEC cmd="ls /"-->" por usuario dr_garcia
+[2026-11-30T03:39:20.361Z] [WARN] Login fallido para usuario: <!--#EXEC cmd="dir \"-->
+[2026-11-30T03:39:20.371Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""><!--#EXEC cmd="ls /"--><" por usuario dr_garcia
+[2026-11-30T03:39:20.376Z] [WARN] Login fallido para usuario: "><!--#EXEC cmd="dir \"--><
+[2026-11-30T03:39:20.382Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<!--#EXEC cmd="dir \"-->" por usuario dr_garcia
+[2026-11-30T03:39:20.391Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.398Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""><!--#EXEC cmd="dir \"--><" por usuario dr_garcia
+[2026-11-30T03:39:20.407Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.417Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.426Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.450Z] [WARN] Login fallido para usuario: '
+[2026-11-30T03:39:20.460Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="'" por usuario dr_garcia
+[2026-11-30T03:39:20.472Z] [WARN] Login fallido para usuario: dr_garcia'
+[2026-11-30T03:39:20.477Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'" por usuario dr_garcia
+[2026-11-30T03:39:20.486Z] [WARN] Login fallido para usuario: "
+[2026-11-30T03:39:20.493Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""" por usuario dr_garcia
+[2026-11-30T03:39:20.500Z] [WARN] Login fallido para usuario: dr_garcia"
+[2026-11-30T03:39:20.507Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"" por usuario dr_garcia
+[2026-11-30T03:39:20.519Z] [WARN] Login fallido para usuario: ;
+[2026-11-30T03:39:20.523Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=";" por usuario dr_garcia
+[2026-11-30T03:39:20.533Z] [WARN] Login fallido para usuario: dr_garcia;
+[2026-11-30T03:39:20.538Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;" por usuario dr_garcia
+[2026-11-30T03:39:20.549Z] [WARN] Login fallido para usuario: '(
+[2026-11-30T03:39:20.551Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="'(" por usuario dr_garcia
+[2026-11-30T03:39:20.556Z] [WARN] Login fallido para usuario: dr_garcia'(
+[2026-11-30T03:39:20.559Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'(" por usuario dr_garcia
+[2026-11-30T03:39:20.572Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:20.577Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T03:39:20.586Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:20.589Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="103-2" por usuario dr_garcia
+[2026-11-30T03:39:20.600Z] [WARN] Login fallido para usuario: dr_garcia AND 1=1 -- 
+[2026-11-30T03:39:20.609Z] [WARN] Login fallido para usuario: dr_garcia' AND '1'='1' -- 
+[2026-11-30T03:39:20.615Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="202/2" por usuario dr_garcia
+[2026-11-30T03:39:20.623Z] [WARN] Login fallido para usuario: dr_garcia" AND "1"="1" -- 
+[2026-11-30T03:39:20.627Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T03:39:20.638Z] [WARN] Login fallido para usuario: dr_garcia AND 1=1
+[2026-11-30T03:39:20.643Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101 AND 1=1 -- " por usuario dr_garcia
+[2026-11-30T03:39:20.653Z] [WARN] Login fallido para usuario: dr_garcia' AND '1'='1
+[2026-11-30T03:39:20.658Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101' AND '1'='1' -- " por usuario dr_garcia
+[2026-11-30T03:39:20.664Z] [WARN] Login fallido para usuario: dr_garcia" AND "1"="1
+[2026-11-30T03:39:20.670Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101" AND "1"="1" -- " por usuario dr_garcia
+[2026-11-30T03:39:20.676Z] [WARN] Login fallido para usuario: dr_garcia UNION ALL select NULL -- 
+[2026-11-30T03:39:20.686Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101 AND 1=1" por usuario dr_garcia
+[2026-11-30T03:39:20.690Z] [WARN] Login fallido para usuario: dr_garcia' UNION ALL select NULL -- 
+[2026-11-30T03:39:20.695Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101' AND '1'='1" por usuario dr_garcia
+[2026-11-30T03:39:20.706Z] [WARN] Login fallido para usuario: dr_garcia" UNION ALL select NULL -- 
+[2026-11-30T03:39:20.713Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101" AND "1"="1" por usuario dr_garcia
+[2026-11-30T03:39:20.719Z] [WARN] Login fallido para usuario: dr_garcia) UNION ALL select NULL -- 
+[2026-11-30T03:39:20.724Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101 UNION ALL select NULL -- " por usuario dr_garcia
+[2026-11-30T03:39:20.728Z] [WARN] Login fallido para usuario: dr_garcia') UNION ALL select NULL -- 
+[2026-11-30T03:39:20.739Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101' UNION ALL select NULL -- " por usuario dr_garcia
+[2026-11-30T03:39:20.748Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:20.756Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101" UNION ALL select NULL -- " por usuario dr_garcia
+[2026-11-30T03:39:20.779Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.787Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101) UNION ALL select NULL -- " por usuario dr_garcia
+[2026-11-30T03:39:20.790Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.808Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101') UNION ALL select NULL -- " por usuario dr_garcia
+[2026-11-30T03:39:20.812Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.819Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T03:39:20.823Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.837Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.846Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.855Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.867Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.875Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:20.887Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:20.894Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.906Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.917Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.926Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.936Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.950Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.959Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.972Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.986Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:20.999Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.009Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.019Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:21.041Z] [WARN] Login fallido para usuario: ";print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));$var="
+[2026-11-30T03:39:21.053Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="";print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));$var="" por usuario dr_garcia
+[2026-11-30T03:39:21.066Z] [WARN] Login fallido para usuario: ';print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));$var='
+[2026-11-30T03:39:21.073Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="';print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));$var='" por usuario dr_garcia
+[2026-11-30T03:39:21.097Z] [WARN] Login fallido para usuario: ${@print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110))}
+[2026-11-30T03:39:21.106Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="${@print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110))}" por usuario dr_garcia
+[2026-11-30T03:39:21.118Z] [WARN] Login fallido para usuario: ${@print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110))}\
+[2026-11-30T03:39:21.123Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="${@print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110))}\" por usuario dr_garcia
+[2026-11-30T03:39:21.189Z] [WARN] Login fallido para usuario: ;print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));
+[2026-11-30T03:39:21.263Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=";print(chr(122).chr(97).chr(112).chr(95).chr(116).chr(111).chr(107).chr(101).chr(110));" por usuario dr_garcia
+[2026-11-30T03:39:21.271Z] [WARN] Login fallido para usuario: "+response.write(570,382*826,203)+"
+[2026-11-30T03:39:21.276Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""+response.write(508,273*834,534)+"" por usuario dr_garcia
+[2026-11-30T03:39:21.289Z] [WARN] Login fallido para usuario: +response.write({0}*{1})+
+[2026-11-30T03:39:21.293Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="+response.write({0}*{1})+" por usuario dr_garcia
+[2026-11-30T03:39:21.306Z] [WARN] Login fallido para usuario: response.write(570,382*826,203)
+[2026-11-30T03:39:21.318Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="response.write(508,273*834,534)" por usuario dr_garcia
+[2026-11-30T03:39:21.329Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.337Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.349Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.357Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.365Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.371Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.379Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.388Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.411Z] [WARN] Login fallido para usuario: cat /etc/passwd
+[2026-11-30T03:39:21.420Z] [WARN] Login fallido para usuario: dr_garcia&cat /etc/passwd&
+[2026-11-30T03:39:21.435Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="cat /etc/passwd" por usuario dr_garcia
+[2026-11-30T03:39:21.439Z] [WARN] Login fallido para usuario: dr_garcia;cat /etc/passwd;
+[2026-11-30T03:39:21.449Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101&cat /etc/passwd&" por usuario dr_garcia
+[2026-11-30T03:39:21.452Z] [WARN] Login fallido para usuario: dr_garcia"&cat /etc/passwd&"
+[2026-11-30T03:39:21.465Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;cat /etc/passwd;" por usuario dr_garcia
+[2026-11-30T03:39:21.472Z] [WARN] Login fallido para usuario: dr_garcia";cat /etc/passwd;"
+[2026-11-30T03:39:21.476Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"&cat /etc/passwd&"" por usuario dr_garcia
+[2026-11-30T03:39:21.487Z] [WARN] Login fallido para usuario: dr_garcia'&cat /etc/passwd&'
+[2026-11-30T03:39:21.493Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101";cat /etc/passwd;"" por usuario dr_garcia
+[2026-11-30T03:39:21.502Z] [WARN] Login fallido para usuario: dr_garcia';cat /etc/passwd;'
+[2026-11-30T03:39:21.506Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'&cat /etc/passwd&'" por usuario dr_garcia
+[2026-11-30T03:39:21.511Z] [WARN] Login fallido para usuario: type %SYSTEMROOT%\win.ini
+[2026-11-30T03:39:21.520Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101';cat /etc/passwd;'" por usuario dr_garcia
+[2026-11-30T03:39:21.523Z] [WARN] Login fallido para usuario: dr_garcia&type %SYSTEMROOT%\win.ini
+[2026-11-30T03:39:21.539Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="type %SYSTEMROOT%\win.ini" por usuario dr_garcia
+[2026-11-30T03:39:21.549Z] [WARN] Login fallido para usuario: dr_garcia|type %SYSTEMROOT%\win.ini
+[2026-11-30T03:39:21.557Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101&type %SYSTEMROOT%\win.ini" por usuario dr_garcia
+[2026-11-30T03:39:21.561Z] [WARN] Login fallido para usuario: dr_garcia"&type %SYSTEMROOT%\win.ini&"
+[2026-11-30T03:39:21.572Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101|type %SYSTEMROOT%\win.ini" por usuario dr_garcia
+[2026-11-30T03:39:21.578Z] [WARN] Login fallido para usuario: dr_garcia"|type %SYSTEMROOT%\win.ini
+[2026-11-30T03:39:21.585Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"&type %SYSTEMROOT%\win.ini&"" por usuario dr_garcia
+[2026-11-30T03:39:21.591Z] [WARN] Login fallido para usuario: dr_garcia'&type %SYSTEMROOT%\win.ini&'
+[2026-11-30T03:39:21.602Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"|type %SYSTEMROOT%\win.ini" por usuario dr_garcia
+[2026-11-30T03:39:21.608Z] [WARN] Login fallido para usuario: dr_garcia'|type %SYSTEMROOT%\win.ini
+[2026-11-30T03:39:21.617Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'&type %SYSTEMROOT%\win.ini&'" por usuario dr_garcia
+[2026-11-30T03:39:21.623Z] [WARN] Login fallido para usuario: get-help
+[2026-11-30T03:39:21.632Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'|type %SYSTEMROOT%\win.ini" por usuario dr_garcia
+[2026-11-30T03:39:21.639Z] [WARN] Login fallido para usuario: dr_garcia;get-help
+[2026-11-30T03:39:21.652Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="get-help" por usuario dr_garcia
+[2026-11-30T03:39:21.666Z] [WARN] Login fallido para usuario: dr_garcia";get-help
+[2026-11-30T03:39:21.674Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;get-help" por usuario dr_garcia
+[2026-11-30T03:39:21.682Z] [WARN] Login fallido para usuario: dr_garcia';get-help
+[2026-11-30T03:39:21.692Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101";get-help" por usuario dr_garcia
+[2026-11-30T03:39:21.699Z] [WARN] Login fallido para usuario: dr_garcia;get-help #
+[2026-11-30T03:39:21.707Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101';get-help" por usuario dr_garcia
+[2026-11-30T03:39:21.711Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.720Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;get-help #" por usuario dr_garcia
+[2026-11-30T03:39:21.726Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.736Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.749Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.757Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.766Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.775Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.783Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.791Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.799Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.808Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.821Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.827Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.835Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.843Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.851Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.858Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.866Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.873Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.887Z] [WARN] Login fallido para usuario: "'
+[2026-11-30T03:39:21.900Z] [WARN] Login fallido para usuario: <!--
+[2026-11-30T03:39:21.906Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""'" por usuario dr_garcia
+[2026-11-30T03:39:21.918Z] [WARN] Login fallido para usuario: ]]>
+[2026-11-30T03:39:21.921Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<!--" por usuario dr_garcia
+[2026-11-30T03:39:21.927Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.938Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="]]>" por usuario dr_garcia
+[2026-11-30T03:39:21.942Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:21.953Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.018Z] [WARN] Login fallido para usuario: zj 6307*7539 zj
+[2026-11-30T03:39:22.021Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj 9697*9651 zj" por usuario dr_garcia
+[2026-11-30T03:39:22.030Z] [WARN] Login fallido para usuario: zj{5674*6242}zj
+[2026-11-30T03:39:22.038Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{1227*4287}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.044Z] [WARN] Login fallido para usuario: zj${2615*5003}zj
+[2026-11-30T03:39:22.052Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj${3294*7267}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.060Z] [WARN] Login fallido para usuario: zj#{4058*1752}zj
+[2026-11-30T03:39:22.067Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj#{5053*3926}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.076Z] [WARN] Login fallido para usuario: zj{#8748*6223}zj
+[2026-11-30T03:39:22.078Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{#5269*7432}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.089Z] [WARN] Login fallido para usuario: zj{@5952*5688}zj
+[2026-11-30T03:39:22.094Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{@5735*9646}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.100Z] [WARN] Login fallido para usuario: zj{{3543*4740}}zj
+[2026-11-30T03:39:22.109Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{{7565*2631}}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.120Z] [WARN] Login fallido para usuario: zj{{=7177*7499}}zj
+[2026-11-30T03:39:22.122Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{{=2084*3620}}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.130Z] [WARN] Login fallido para usuario: zj<%=7614*6218%>zj
+[2026-11-30T03:39:22.142Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj<%=6550*1605%>zj" por usuario dr_garcia
+[2026-11-30T03:39:22.151Z] [WARN] Login fallido para usuario: zj#set($x=4103*9640)${x}zj
+[2026-11-30T03:39:22.155Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj#set($x=8692*5895)${x}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.159Z] [WARN] Login fallido para usuario: zj<p th:text="${2219*1297}"></p>zj
+[2026-11-30T03:39:22.161Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj<p th:text="${2436*6749}"></p>zj" por usuario dr_garcia
+[2026-11-30T03:39:22.168Z] [WARN] Login fallido para usuario: zj{@math key="5700" method="multiply" operand="2746"/}zj
+[2026-11-30T03:39:22.176Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{@math key="1697" method="multiply" operand="7257"/}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.184Z] [WARN] Login fallido para usuario: zj{{33770|add:15600}}zj
+[2026-11-30T03:39:22.188Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{{12590|add:61220}}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.192Z] [WARN] Login fallido para usuario: zj{{print "7494" "2174"}}zj
+[2026-11-30T03:39:22.207Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="zj{{print "5549" "1177"}}zj" por usuario dr_garcia
+[2026-11-30T03:39:22.217Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.227Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.240Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.252Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.267Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.277Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.291Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.303Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.315Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.330Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.343Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.372Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.388Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.440Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.475Z] [WARN] Login fallido para usuario: <#assign ex="freemarker.template.utility.Execute"?new()> ${ ex("sleep 15") }
+[2026-11-30T03:39:22.481Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<#assign ex="freemarker.template.utility.Execute"?new()> ${ ex("sleep 15") }" por usuario dr_garcia
+[2026-11-30T03:39:22.497Z] [WARN] Login fallido para usuario: #set($engine="")
+#set($proc=$engine.getClass().forName("java.lang.Runtime").getRuntime().exec("sleep 15"))
+#set($null=$proc.waitFor())
+${null}
+[2026-11-30T03:39:22.507Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="#set($engine="")
+#set($proc=$engine.getClass().forName("java.lang.Runtime").getRuntime().exec("sleep 15"))
+#set($null=$proc.waitFor())
+${null}" por usuario dr_garcia
+[2026-11-30T03:39:22.518Z] [WARN] Login fallido para usuario: {{= global.process.mainModule.require('child_process').execSync('sleep 15').toString() }}
+[2026-11-30T03:39:22.525Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="{{= global.process.mainModule.require('child_process').execSync('sleep 15').toString() }}" por usuario dr_garcia
+[2026-11-30T03:39:22.536Z] [WARN] Login fallido para usuario: <%= global.process.mainModule.require('child_process').execSync('sleep 15').toString()%>
+[2026-11-30T03:39:22.545Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<%= global.process.mainModule.require('child_process').execSync('sleep 15').toString()%>" por usuario dr_garcia
+[2026-11-30T03:39:22.553Z] [WARN] Login fallido para usuario: #{global.process.mainModule.require('child_process').execSync('sleep 15').toString()}
+[2026-11-30T03:39:22.555Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="#{global.process.mainModule.require('child_process').execSync('sleep 15').toString()}" por usuario dr_garcia
+[2026-11-30T03:39:22.564Z] [WARN] Login fallido para usuario: {{range.constructor("return eval(\"global.process.mainModule.require('child_process').execSync('sleep 15').toString()\")")()}}
+[2026-11-30T03:39:22.573Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="{{range.constructor("return eval(\"global.process.mainModule.require('child_process').execSync('sleep 15').toString()\")")()}}" por usuario dr_garcia
+[2026-11-30T03:39:22.579Z] [WARN] Login fallido para usuario: {{"".__class__.__mro__[1].__subclasses__()[157].__repr__.__globals__.get("__builtins__").get("__import__")("subprocess").check_output("sleep 15")}}
+[2026-11-30T03:39:22.590Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="{{"".__class__.__mro__[1].__subclasses__()[157].__repr__.__globals__.get("__builtins__").get("__import__")("subprocess").check_output("sleep 15")}}" por usuario dr_garcia
+[2026-11-30T03:39:22.601Z] [WARN] Login fallido para usuario: ${__import__("subprocess").check_output("sleep 15", shell=True)}
+[2026-11-30T03:39:22.607Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="${__import__("subprocess").check_output("sleep 15", shell=True)}" por usuario dr_garcia
+[2026-11-30T03:39:22.619Z] [WARN] Login fallido para usuario: {{__import__("subprocess").check_output("sleep 15", shell=True)}}
+[2026-11-30T03:39:22.622Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="{{__import__("subprocess").check_output("sleep 15", shell=True)}}" por usuario dr_garcia
+[2026-11-30T03:39:22.634Z] [WARN] Login fallido para usuario: <%=%x(sleep 15)%>
+[2026-11-30T03:39:22.643Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<%=%x(sleep 15)%>" por usuario dr_garcia
+[2026-11-30T03:39:22.657Z] [WARN] Login fallido para usuario: #{%x(sleep 15)}
+[2026-11-30T03:39:22.661Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="#{%x(sleep 15)}" por usuario dr_garcia
+[2026-11-30T03:39:22.668Z] [WARN] Login fallido para usuario: {system("sleep 15")}
+[2026-11-30T03:39:22.671Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="{system("sleep 15")}" por usuario dr_garcia
+[2026-11-30T03:39:22.678Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.688Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.698Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.705Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.716Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.723Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.729Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.738Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.745Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.754Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.761Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.769Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.788Z] [WARN] Login fallido para usuario: dr_garcia&sleep 15.0&
+[2026-11-30T03:39:22.795Z] [WARN] Login fallido para usuario: dr_garcia;sleep 15.0;
+[2026-11-30T03:39:22.800Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101&sleep 15.0&" por usuario dr_garcia
+[2026-11-30T03:39:22.805Z] [WARN] Login fallido para usuario: dr_garcia"&sleep 15.0&"
+[2026-11-30T03:39:22.809Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;sleep 15.0;" por usuario dr_garcia
+[2026-11-30T03:39:22.814Z] [WARN] Login fallido para usuario: dr_garcia";sleep 15.0;"
+[2026-11-30T03:39:22.821Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"&sleep 15.0&"" por usuario dr_garcia
+[2026-11-30T03:39:22.824Z] [WARN] Login fallido para usuario: dr_garcia'&sleep 15.0&'
+[2026-11-30T03:39:22.828Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101";sleep 15.0;"" por usuario dr_garcia
+[2026-11-30T03:39:22.837Z] [WARN] Login fallido para usuario: dr_garcia';sleep 15.0;'
+[2026-11-30T03:39:22.842Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'&sleep 15.0&'" por usuario dr_garcia
+[2026-11-30T03:39:22.845Z] [WARN] Login fallido para usuario: dr_garcia&timeout /T 15.0
+[2026-11-30T03:39:22.853Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101';sleep 15.0;'" por usuario dr_garcia
+[2026-11-30T03:39:22.858Z] [WARN] Login fallido para usuario: dr_garcia|timeout /T 15.0
+[2026-11-30T03:39:22.870Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101&timeout /T 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.878Z] [WARN] Login fallido para usuario: dr_garcia"&timeout /T 15.0&"
+[2026-11-30T03:39:22.883Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101|timeout /T 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.888Z] [WARN] Login fallido para usuario: dr_garcia"|timeout /T 15.0
+[2026-11-30T03:39:22.893Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"&timeout /T 15.0&"" por usuario dr_garcia
+[2026-11-30T03:39:22.903Z] [WARN] Login fallido para usuario: dr_garcia'&timeout /T 15.0&'
+[2026-11-30T03:39:22.906Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101"|timeout /T 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.911Z] [WARN] Login fallido para usuario: dr_garcia'|timeout /T 15.0
+[2026-11-30T03:39:22.917Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'&timeout /T 15.0&'" por usuario dr_garcia
+[2026-11-30T03:39:22.923Z] [WARN] Login fallido para usuario: dr_garcia;start-sleep -s 15.0
+[2026-11-30T03:39:22.931Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101'|timeout /T 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.938Z] [WARN] Login fallido para usuario: dr_garcia";start-sleep -s 15.0
+[2026-11-30T03:39:22.942Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;start-sleep -s 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.950Z] [WARN] Login fallido para usuario: dr_garcia';start-sleep -s 15.0
+[2026-11-30T03:39:22.959Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101";start-sleep -s 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.969Z] [WARN] Login fallido para usuario: dr_garcia;start-sleep -s 15.0 #
+[2026-11-30T03:39:22.973Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101';start-sleep -s 15.0" por usuario dr_garcia
+[2026-11-30T03:39:22.979Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:22.984Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="101;start-sleep -s 15.0 #" por usuario dr_garcia
+[2026-11-30T03:39:22.990Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.001Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.007Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.012Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.025Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.033Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.038Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.044Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.053Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.062Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.070Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.077Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.088Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.095Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.103Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.141Z] [WARN] Login fallido para usuario: sAthRpiSaPDOTIqIbNmklcHEgtxiHjXTmdauNAkgxvlncxlcooyqiSHvwjdhYXxafVRNlCMCOFqjGIkBRSrCQrNmvKnbVNBDaNfkHLnejeNFFcIStHTpVGDQFxOdGEIPkMtbBLRxGbqVkhguxWoHdlALDKxOgjSMObZcIhRWCQKPVjpNquGpsBAbxpFeOjHBhLwXMbqxPqgwfvjmBcTkIKvJqfAyIspmKKKjAWlXPIKPhaMgenhUfopsHopNJsDkWvBMAlMqoscCeIsanFmnkfCgcmVAHcDjdglCrTgihLWwjFWXgTUCVYyYoMUnavJleDofsXgfKxXtAuyYJZsTYutJScKiFrorMyNJZLOpXdQvWOeDpxqdrYRrDXueZhwsYwEwnEWcEnkwHNfJJXgiGJUuZJUutqgvnnXLDQZChLPZtgbNYmbxXDwmwqcsTuoNVSJwfVmPDHbltQQDyRFVSufMpwWPFdAjBPjCBSCbPTPhKlUWTLYlLUAKjeOrQLTkJONJlEQlCDDtcTvioqvvwCJjNpVaBbNPFgYTCafuOlLcnLveBlNMyTyjatSglGmSluLtFjHAssREwqJdtkVYIcRsgDWMNNfAmLCQakeWcxMknQZZckQZmZOUXYUJDTklQXisHvWFEIkeAevFtHEVVyqWJAJWfmoPrRIQXCIopUPwsRRJpDuGoDRRLKPOwFlQICvERTycupdbOChmZWGWFhGJEPMShAWlFHihCgAYpBhhUOfjVGxHdUBQfuyWRDTIQFLHMUOxvGFdGFGDmYLOKcePjtXdwUdZFRvlTQPgYpByPpVIWvenfGSyXiUatPGeFKimPqMeYVooeeLnmjZOFAnYFIPRaRDLpHffWqoQvSOMVWhnuEOJdrhRekRwIpyBrBnxenixKlPCeLwkyXvPqRrvyiwpmDLgkPtOLqrRgfPNJCyDtpMtBldqsSmPLtTNvHZfXvJFsUvQiefcQHpWhNpwudMMQfBZIgAZVBFUXPGSAyxfMjHoDFDmSUJDRkbUPvZsMWdgSeyxQmDbFmWxRPMZQqeBmgyBsoIrbdevGRlDkSgJdNlOmNBBHveNNvagWYJTcNagSuJkwruEETEvbQqoMbwYFHZAmBEFbetEKUqSfVcXPxNClNcCwRiIXJfobSLDQHNgaKCwNcVFJwnDwSSOraKJtQvWFodyPgUtMEhWjZBUfDcSFFwZpdsihqHJcSUpexlZJEAphhEPthdXgbUZuETXDEkvSGscQKEBcbKZbZxcLBtnJXPVTXQhIdTIlqUuvbpYHeyhITQsZAkPThNHlGKNKYsnGQJippqINbnNdaDvGkTxyWVnquIahOQQfNFMZguNYyNtpKgmAobeewqeWKJdBIeQfkgBsvTwRejwKSaOFUlsqjTEeWVhqIQXsUiDeHhPCryJikXHWsyoJAoZEtARLGogeZdYJLrllniAqtLTGROSPFNAoEkJyukIuWmLjNnCNhTawuXkbxPgrlvjJxeUGrZjDkMsOwWqULhTcOvFmybqPCxvWuaogaZqYABunJZNGOGxQTJwIRiMmnFcaaitBXWirDdLmghJtIBbBYpVcJfSwZFJHqNZjvTgiNUdkqwhUgYouIPAeLyKSGkqRTPGegPuapqxkdhjUsPSjfkpLoihfOrPSElEvYCQvOvWJYYcHvZLiMltJncgUuhsavOhVNdNipJmEBUsQZsYicbqIunyXYraBqUaTTsOZQHXUibWioilViQyolFoaVEOqNwAlPPdbcblrXbsYDpgdYdvgXvdCBnASZxwbaCKhkBBqcnYASmXKtJufCrTxfdHJWiBIGHkRoWynyLEWeYdkExgBsYhWgPwEqBkvEXuoXNhOpVDbhfQvNcsUmLKnYhXqjYATwqJxjUaGdoqnkiRpYSADJmRsVeavPsZbKYJqmcowaXeYmIWbmokljJymhXOjBMTvMLMSLgPLPxJilcdMMdrTlQUKZXbedsLQOLenFxQTGtAYDymamiKQXhEiNuEBJZCfFaZCUOxaGALMAVbUAvIMrdVFBaQmIgvXGQDCKleiyDtNZhJwCJEtCYvXjUyZYxrAHMRRNquANmTLSrkcyxZgKuC
+[2026-11-30T03:39:23.151Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.159Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="QmOixensJfZlcyYAvSxRCTTDmBncVMDGnTDsjaUjjGokusiMZeqHtFbTsryNgESQpexxouaojEefyLrxiPhehmbxxkXOKhXNYTlxAliVZOxDTVvSOJkCiPrmKNDrasbKyrJjNqOMaUoVQbEIVOcPUxOBjSURVRdVXfPMShvSBOMEwpdJrJqslfaSQSbKxZbXSWJeqEkQmOVLftFDQxdUurKdOGFgxiAGCFqctHTEVcXNjWijNviPOJjWrBMOHAqfLSWwAuxCVkVmASodxhAIOsxRxkxEyeUIPGAGkTbcnnmTPjASjNkVggOCNFUmmYOaxswBERJjCRycwJedjdpySfeAnUBkwRDsigIWGeSlLuZpeekSynrRZBAHtgXbYfLwWXrhlGMIlWoiaocSYLUbFuingybjtuHEiJVaAbIWAsxkQrlDqmUnmkhjBupuxUhdBvuOxKXjUmUdGcVaLXfWyZYcJMCIJaxvJSEaOrNaaoSnSdQeIMolnpmXSkhvieBnOdxEeMWKGdRANwkiMvnyJxldOXuiBGXQYwnwgstKfyMXqfMTlmXJdgmvCuyxomwsdxFVyltysaTOxWOaysWHSjXBumWsAvGOaoRtEELIajPLibdXuKWtuaYlQTnSRGmTIfPGfsjYABROeTmDUjrniSpOKwkWCXfaUhRwkfPKXgRUxuoSxEtCvBPuUnScdqsxwTDsbTKvBVypAapyCNRBMNWvTlNfLaplRkIWxoJxdJuesDcglnURJpukphhymNoMIoIlUGNOehFlwwmBFCPTSmoFSjOTCIHVeDnIkHqHjKripoFtOrcOqjhwDKWocPpEqqxcTXuBdUrOYEpJWSDhQCAlktaftPpJidrcdCiCUcwUnSaqoswfIlcHvexpubFdSZRgjkZdNDVWmqwvPmWvOOUCOAsyTLuSKJVphBvimHrhpQciNKXTKrokJYamtdEkUHJReJXyynYAxQeeSaJTjVZVDFqSMMcsPCDWuKUGGBurMMkPKUGSrFQZmgaKcfxJbeIidYVfQifUWwwGglONurZftihAxQYGShDPNwqbTMiaDuuNxRqhfRCPZJSEjWWgcrUbYrIchvFUFwGmGCDARICcvWFKdScQBmnEJRRFaNXnMBMfbxolYWXAMcSdtDnBcpbiJYqUNxyWNJtTPmBXmYDEjwsiEEqFqOQiwJmoJXdkIchgWMloUUhuuyoPMFmVcwOApmfDatPOdwxmXdyBbplKpBjyknPdIdmrpaJpYcPfgIHrKhVTNBIsoyAHtLZxYonxhWLxIOeHNkXrciypKOwHnJfpWkauoKrAVRKFtswQDjekruFCmkPGBKIHxvPjIwWYtWWBBXyWIECiEgBIbrdxfOSeGRgcWKIgYBUItXvIHCaDyvLZmcrORjHasvIAVduNvgimcIIYeGemGNGTFsUlbekNokYRUATfWWMORXUDyMDHvcFByuTsWokkSBQAQYmWpnxTnhPPFvUuDSoPECmMxevFXmZlLOsOvgUtKypNFwYsvGFQsYaudUmDBVFZLgWZTdFvbXABAkcGtRMTpncmQqwUcomWbtXpwAhTwEPSaSaVWOxGDfRHyAWITvttrtwyJqNaJdaVEPPbOPXYhGfnZbCESetdcOHIWEOyCfHxuYwGUKndCoPeCGWnNLbwelmDehdlHlTGUSeqYesRMduPnHSgSwZXMVTKGoTUMgkrlbaJJWCPfoUAvpyjHUoICFjQMiZGuAXKrTJpwKVKQPMBEqicdnTTBHHWSrhktbQVqwsdYMpTyQPLbheErSGnDkQCEvqRDqLiCcJAFMSunZyReuklTitjkFGHXaYeAbaoIRwxYDnbRuNtsTBnVMjNStllZLTnaEOWwTfidEZAaGsfkakbsbJSodPdNwIJTXTnbSPYQCMXHTQTRunLkbaVBDVLLavVjaQpbSFuncBhvuZZohVbThVJsnIcJMQOoreIfhJHBPWiopDeHpHpVrBuWyOdyDqfLEdOGaEDocWWniGXrVytngroKPDPfaKarhpUEbkHXFZdQZcodPbWUtOtHOwNqqymYURDSpiVrVTbiCCauYBVFhctwvyZGPRaeypnBduSipYh" por usuario dr_garcia
+[2026-11-30T03:39:23.173Z] [WARN] Login fallido para usuario: ZAP
+[2026-11-30T03:39:23.190Z] [WARN] Login fallido para usuario: ZAP%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s
+
+[2026-11-30T03:39:23.193Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="ZAP" por usuario dr_garcia
+[2026-11-30T03:39:23.200Z] [WARN] Login fallido para usuario: ZAP %1!s%2!s%3!s%4!s%5!s%6!s%7!s%8!s%9!s%10!s%11!s%12!s%13!s%14!s%15!s%16!s%17!s%18!s%19!s%20!s%21!n%22!n%23!n%24!n%25!n%26!n%27!n%28!n%29!n%30!n%31!n%32!n%33!n%34!n%35!n%36!n%37!n%38!n%39!n%40!n
+
+[2026-11-30T03:39:23.205Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="ZAP%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s%n%s
+" por usuario dr_garcia
+[2026-11-30T03:39:23.212Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.245Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="ZAP %1!s%2!s%3!s%4!s%5!s%6!s%7!s%8!s%9!s%10!s%11!s%12!s%13!s%14!s%15!s%16!s%17!s%18!s%19!s%20!s%21!n%22!n%23!n%24!n%25!n%26!n%27!n%28!n%29!n%30!n%31!n%32!n%33!n%34!n%35!n%36!n%37!n%38!n%39!n%40!n
+" por usuario dr_garcia
+[2026-11-30T03:39:23.256Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.265Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.302Z] [WARN] Login fallido para usuario: Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+[2026-11-30T03:39:23.324Z] [WARN] Login fallido para usuario: any
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+[2026-11-30T03:39:23.351Z] [WARN] Login fallido para usuario: any?
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+[2026-11-30T03:39:23.371Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e" por usuario dr_garcia
+[2026-11-30T03:39:23.379Z] [WARN] Login fallido para usuario: any
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+[2026-11-30T03:39:23.404Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e" por usuario dr_garcia
+[2026-11-30T03:39:23.409Z] [WARN] Login fallido para usuario: any?
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+[2026-11-30T03:39:23.418Z] [WARN] Login fallido para usuario: any
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+
+[2026-11-30T03:39:23.437Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any?
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e" por usuario dr_garcia
+[2026-11-30T03:39:23.456Z] [WARN] Login fallido para usuario: any?
+Set-cookie: Tamper=2ecaf4ef-65dc-4fec-a722-fd6b624902c2
+
+[2026-11-30T03:39:23.462Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e" por usuario dr_garcia
+[2026-11-30T03:39:23.473Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.476Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any?
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e" por usuario dr_garcia
+[2026-11-30T03:39:23.486Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.488Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e
+" por usuario dr_garcia
+[2026-11-30T03:39:23.495Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.499Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="any?
+Set-cookie: Tamper=d5dbb37d-b032-486d-b929-cb11c27cbe3e
+" por usuario dr_garcia
+[2026-11-30T03:39:23.504Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.511Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.523Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.532Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.545Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:23.554Z] [WARN] Login fallido para usuario: null
+[2026-11-30T03:39:23.560Z] [WARN] Login fallido para usuario: 
+[2026-11-30T03:39:23.562Z] [INFO] Expediente ID=101 consultado legitimamente por dr_garcia
+[2026-11-30T03:39:23.569Z] [WARN] Login fallido para usuario: @
+[2026-11-30T03:39:23.576Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="" por usuario dr_garcia
+[2026-11-30T03:39:23.579Z] [WARN] Login fallido para usuario: +
+[2026-11-30T03:39:23.586Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="" por usuario dr_garcia
+[2026-11-30T03:39:23.590Z] [WARN] Login fallido para usuario:  
+[2026-11-30T03:39:23.594Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="@" por usuario dr_garcia
+[2026-11-30T03:39:23.605Z] [WARN] Login fallido para usuario: |
+[2026-11-30T03:39:23.609Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="+" por usuario dr_garcia
+[2026-11-30T03:39:23.621Z] [INFO] Login exitoso y JWT emitido para: dr_garcia
+[2026-11-30T03:39:23.638Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=" " por usuario dr_garcia
+[2026-11-30T03:39:23.648Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.652Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="|" por usuario dr_garcia
+[2026-11-30T03:39:23.658Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.668Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.673Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.681Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.689Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.723Z] [WARN] Login fallido para usuario: <
+[2026-11-30T03:39:23.730Z] [WARN] Login fallido para usuario: <xsl:value-of select="system-property('xsl:vendor')"/>
+[2026-11-30T03:39:23.741Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<" por usuario dr_garcia
+[2026-11-30T03:39:23.750Z] [WARN] Login fallido para usuario: system-property('xsl:vendor')/>
+[2026-11-30T03:39:23.756Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<xsl:value-of select="system-property('xsl:vendor')"/>" por usuario dr_garcia
+[2026-11-30T03:39:23.762Z] [WARN] Login fallido para usuario: "/><xsl:value-of select="system-property('xsl:vendor')"/><!--
+[2026-11-30T03:39:23.770Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="system-property('xsl:vendor')/>" por usuario dr_garcia
+[2026-11-30T03:39:23.776Z] [WARN] Login fallido para usuario: <xsl:value-of select="system-property('xsl:vendor')"/><!--
+[2026-11-30T03:39:23.787Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id=""/><xsl:value-of select="system-property('xsl:vendor')"/><!--" por usuario dr_garcia
+[2026-11-30T03:39:23.794Z] [WARN] Login fallido para usuario: <xsl:value-of select="document('http://127.0.0.1:22')"/>
+[2026-11-30T03:39:23.803Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<xsl:value-of select="system-property('xsl:vendor')"/><!--" por usuario dr_garcia
+[2026-11-30T03:39:23.812Z] [WARN] Login fallido para usuario: <xsl:variable name="rtobject" select="runtime:getRuntime()"/>
+<xsl:variable name="process" select="runtime:exec($rtobject,'erroneous_command')"/>
+<xsl:variable name="waiting" select="process:waitFor($process)"/>
+<xsl:value-of select="$process"/>
+[2026-11-30T03:39:23.822Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<xsl:value-of select="document('http://127.0.0.1:22')"/>" por usuario dr_garcia
+[2026-11-30T03:39:23.837Z] [WARN] Login fallido para usuario: <xsl:value-of select="php:function('exec','erroneous_command 2>&amp;1')"/>
+[2026-11-30T03:39:23.840Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<xsl:variable name="rtobject" select="runtime:getRuntime()"/>
+<xsl:variable name="process" select="runtime:exec($rtobject,'erroneous_command')"/>
+<xsl:variable name="waiting" select="process:waitFor($process)"/>
+<xsl:value-of select="$process"/>" por usuario dr_garcia
+[2026-11-30T03:39:23.857Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.878Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="<xsl:value-of select="php:function('exec','erroneous_command 2>&amp;1')"/>" por usuario dr_garcia
+[2026-11-30T03:39:23.888Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.896Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:23.913Z] [WARN] Login fallido para usuario: dr_garcia
+[2026-11-30T03:39:25.104Z] [CRITICO] Posible ataque SQL Injection detectado en parametro id="" por usuario dr_garcia

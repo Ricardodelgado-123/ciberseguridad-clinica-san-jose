@@ -1,0 +1,1 @@
+CLINICA=San Jose S.A. | EXPEDIENTE_ID=101 | PACIENTE=Juan Perez | DIAGNOSTICO=Hipertension controlada

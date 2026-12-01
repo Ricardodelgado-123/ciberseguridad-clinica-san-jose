@@ -1,0 +1,11 @@
+﻿terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform.lock.hcl
+api/login_body.json
+docs/
+*.mp4
+*.pdf
+*.pptx
+*.docx
+*.tmp

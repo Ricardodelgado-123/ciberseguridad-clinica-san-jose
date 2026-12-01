@@ -1,0 +1,1 @@
+alert tcp any any -> $HOME_NET 445 (msg:"ALERTA CRITICA APT29 - Posible Exploit SMB MS17-010"; flow:to_server,established; content:"|ff|SMB"; sid:1000001; rev:1;)

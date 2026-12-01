@@ -1,0 +1,50 @@
+﻿[
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6519363-06:00",
+        "Policy":  "ISO27001-A.8.20-Firewall-SMB",
+        "NIST":  "SC-7",
+        "GDPR":  "Art.32",
+        "Status":  "Compliant",
+        "Detail":  "3 reglas activas bloqueando C2/SMB"
+    },
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6585741-06:00",
+        "Policy":  "ISO27001-A.8.5-Auth-JWT-API",
+        "NIST":  "IA-2 / AC-3",
+        "GDPR":  "Art.32",
+        "Status":  "Compliant",
+        "Detail":  "JWT HS256 + Anti-IDOR + Anti-SQLi"
+    },
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6585741-06:00",
+        "Policy":  "ISO27001-A.8.15-Monitoreo-Logs",
+        "NIST":  "AU-2 / SI-4",
+        "GDPR":  "Art.33",
+        "Status":  "Compliant",
+        "Detail":  "security_monitor.log con alertas activas"
+    },
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6585741-06:00",
+        "Policy":  "ISO27001-A.8.13-Backups-SHA256",
+        "NIST":  "CP-9 / SI-7",
+        "GDPR":  "Art.32",
+        "Status":  "Compliant",
+        "Detail":  "Respaldo local verificado con SHA-256"
+    },
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6590754-06:00",
+        "Policy":  "ISO27001-A.8.24-TLS-GDPR",
+        "NIST":  "SC-8 / SC-28",
+        "GDPR":  "Art.32",
+        "Status":  "NonCompliant -\u003e Compliant",
+        "Detail":  "Desviacion remediada: TLS 1.3 + AES-256"
+    },
+    {
+        "Timestamp":  "2026-11-30T22:29:29.6590754-06:00",
+        "Policy":  "ISO27001-IaC-Multicloud-TF",
+        "NIST":  "CM-2",
+        "GDPR":  "Art.25",
+        "Status":  "Compliant",
+        "Detail":  "Terraform AWS + Azure Policy validado"
+    }
+]
